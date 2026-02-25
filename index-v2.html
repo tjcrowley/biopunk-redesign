@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Biopunk Laboratory — San Francisco's community biotech lab. Classes, membership, and open science in the heart of the city." />
+  <title>BIOPUNK_LAB // SAN FRANCISCO</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles-v2.css" />
+</head>
+<body>
+
+  <!-- ╔══════════════════════════════════════╗
+       ║  NAV                                  ║
+       ╚══════════════════════════════════════╝ -->
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo">[BIOPUNK_LAB]</a>
+
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" id="nav-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="https://lu.ma/biopunk" target="_blank" rel="noopener">&gt; CALENDAR</a></li>
+      <li><a href="https://discord.gg/biopunk" target="_blank" rel="noopener">&gt; DISCORD</a></li>
+      <li><a href="https://frontiertower.io/apply" target="_blank" rel="noopener">&gt; MEMBERSHIP</a></li>
+      <li><a href="https://instagram.com/biopunklab" target="_blank" rel="noopener">&gt; @BIOPUNKLAB</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- ╔══════════════════════════════════════╗
+       ║  HERO / BOOT SCREEN                   ║
+       ╚══════════════════════════════════════╝ -->
+  <section id="hero" aria-label="Hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-tint" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-system-line">// INITIALIZING BIOPUNK LABORATORY — SYS v1.0.2</div>
+      <div class="hero-system-line">// BOOT SEQUENCE STARTED&hellip; OK</div>
+
+      <div class="hero-title-wrap" aria-label="BIOPUNK">
+        <span class="hero-title">BIOPUNK</span>
+      </div>
+
+      <div class="hero-subtitle">LABORATORY</div>
+
+      <div class="hero-divider">
+        ========================================================================================
+      </div>
+
+      <div class="hero-status-lines" role="list">
+        <div class="hero-status-line" role="listitem">
+          <span class="label">SYSTEM&nbsp;&nbsp;&nbsp;&nbsp;:</span>
+          <span class="value">ONLINE</span>
+        </div>
+        <div class="hero-status-line" role="listitem">
+          <span class="label">LOCATION&nbsp;&nbsp;:</span>
+          <span class="value">SAN FRANCISCO, CA</span>
+        </div>
+        <div class="hero-status-line" role="listitem">
+          <span class="label">STATUS&nbsp;&nbsp;&nbsp;&nbsp;:</span>
+          <span class="value">ACCEPTING MEMBERS</span>
+        </div>
+        <div class="hero-status-line" role="listitem">
+          <span class="label">MISSION&nbsp;&nbsp;&nbsp;:</span>
+          <span class="value">OPEN SCIENCE FOR EVERYONE</span>
+        </div>
+      </div>
+
+      <div class="hero-cursor-line">
+        <span>&gt;_</span>
+        <span class="cursor-blink">█</span>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="https://frontiertower.io/apply" target="_blank" rel="noopener" class="btn-terminal">
+          &gt; JOIN THE LAB
+        </a>
+        <a href="https://opencollective.com/biopunk" target="_blank" rel="noopener" class="btn-ghost">
+          &gt; CONTRIBUTE
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ╔══════════════════════════════════════╗
+       ║  SECTION DIVIDER                      ║
+       ╚══════════════════════════════════════╝ -->
+  <div class="section-divider" aria-hidden="true">
+    &gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;
+  </div>
+
+
+  <!-- ╔══════════════════════════════════════╗
+       ║  SYSTEM STATUS STRIP                  ║
+       ╚══════════════════════════════════════╝ -->
+  <div id="status-strip" role="region" aria-label="System status">
+    <div class="status-item">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-label">MEMBERS</span>
+      <span class="status-sep">::</span>
+      <span class="status-val">ACTIVE</span>
+    </div>
+
+    <div class="status-pipe" aria-hidden="true">|</div>
+
+    <div class="status-item">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-label">CLASSES</span>
+      <span class="status-sep">::</span>
+      <span class="status-val">ONGOING</span>
+    </div>
+
+    <div class="status-pipe" aria-hidden="true">|</div>
+
+    <div class="status-item">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-label">LAB</span>
+      <span class="status-sep">::</span>
+      <span class="status-val">DOWNTOWN SF</span>
+    </div>
+
+    <div class="status-pipe" aria-hidden="true">|</div>
+
+    <div class="status-item">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-label">ACCESS</span>
+      <span class="status-sep">::</span>
+      <span class="status-val">OPEN</span>
+    </div>
+  </div>
+
+
+  <!-- ╔══════════════════════════════════════╗
+       ║  DIVIDER                              ║
+       ╚══════════════════════════════════════╝ -->
+  <div class="section-divider" aria-hidden="true">
+    &gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;
+  </div>
+
+
+  <!-- ╔══════════════════════════════════════╗
+       ║  TAKE A CLASS                         ║
+       ╚══════════════════════════════════════╝ -->
+  <section id="classes" class="content-section" aria-labelledby="classes-heading">
+    <div class="container">
+      <div class="section-inner">
+
+        <div class="section-image-wrap">
+          <img
+            src="images/class.webp"
+            alt="Biopunk Laboratory class in session — hands-on biotech workshop"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="section-text">
+          <div class="section-tag">// MODULE_01 // EDUCATION //</div>
+          <h2 class="section-heading" id="classes-heading">
+            <span class="prompt">&gt;&nbsp;</span>TAKE_A_CLASS
+          </h2>
+          <div class="section-body">
+            <p>
+              Run pipettes. Sequence genomes. Grow cultures.
+              Biopunk Lab offers hands-on workshops and courses in
+              molecular biology, bioinformatics, DIY biotech, and
+              more — no PhD required.
+            </p>
+            <p>
+              From beginner intros to advanced techniques, our
+              instructors bring real lab experience to every session.
+              Science belongs to everyone.
+            </p>
+          </div>
+          <div>
+            <a href="https://lu.ma/biopunk" target="_blank" rel="noopener" class="btn-terminal">
+              &gt; GET_DETAILS
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- divider -->
+  <div class="section-divider" aria-hidden="true">
+    &gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;
+  </div>
+
+
+  <!-- ╔══════════════════════════════════════╗
+       ║  BECOME A MEMBER                      ║
+       ╚══════════════════════════════════════╝ -->
+  <section id="membership" class="content-section" aria-labelledby="membership-heading">
+    <div class="container">
+      <div class="section-inner reverse">
+
+        <div class="section-image-wrap">
+          <img
+            src="images/members.webp"
+            alt="Biopunk Lab members collaborating in the community biotech space"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="section-text">
+          <div class="section-tag">// MODULE_02 // MEMBERSHIP //</div>
+          <h2 class="section-heading" id="membership-heading">
+            <span class="prompt">&gt;&nbsp;</span>BECOME_A_MEMBER
+          </h2>
+          <div class="section-body">
+            <p>
+              Get full access to the lab, equipment, and a
+              community of biohackers, researchers, artists,
+              and tinkerers. Monthly membership at Frontier Tower,
+              downtown San Francisco.
+            </p>
+            <p>
+              Equipment includes PCR machines, microscopes,
+              centrifuges, gel electrophoresis rigs, and
+              growing media. Your experiments. Our tools.
+            </p>
+          </div>
+          <div>
+            <a href="https://frontiertower.io/apply" target="_blank" rel="noopener" class="btn-terminal">
+              &gt; APPLY_FOR_MEMBERSHIP
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- divider -->
+  <div class="section-divider" aria-hidden="true">
+    &gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;&nbsp;&gt;
+  </div>
+
+
+  <!-- ╔══════════════════════════════════════╗
+       ║  JOIN US / CONTRIBUTE                 ║
+       ╚══════════════════════════════════════╝ -->
+  <section id="support" class="content-section" aria-labelledby="support-heading">
+    <div class="container">
+      <div class="section-inner">
+
+        <div class="section-image-wrap">
+          <img
+            src="images/lab.webp"
+            alt="Biopunk Laboratory — the community biotech lab space in San Francisco"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="section-text">
+          <div class="section-tag">// MODULE_03 // SUPPORT //</div>
+          <h2 class="section-heading" id="support-heading">
+            <span class="prompt">&gt;&nbsp;</span>JOIN_US
+          </h2>
+          <div class="section-body">
+            <p>
+              Biopunk Lab is a community project. We run on member
+              dues, small donations, and the generosity of people who
+              believe open science matters.
+            </p>
+            <p>
+              Contribute to keep the lights on, fund new equipment,
+              and subsidize access for members who can't afford full
+              rates. Every dollar goes directly to the lab.
+            </p>
+          </div>
+          <div>
+            <a href="https://opencollective.com/biopunk" target="_blank" rel="noopener" class="btn-terminal">
+              &gt; CONTRIBUTE_NOW
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ╔══════════════════════════════════════╗
+       ║  FOOTER                               ║
+       ╚══════════════════════════════════════╝ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">BIOPUNK_LAB // SAN FRANCISCO</div>
+          <div class="footer-tagline">// OPEN SCIENCE. OPEN ACCESS. OPEN SOURCE.</div>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="https://lu.ma/biopunk" target="_blank" rel="noopener">&gt; CALENDAR</a>
+          <a href="https://discord.gg/biopunk" target="_blank" rel="noopener">&gt; DISCORD</a>
+          <a href="https://frontiertower.io/apply" target="_blank" rel="noopener">&gt; MEMBERSHIP</a>
+          <a href="https://opencollective.com/biopunk" target="_blank" rel="noopener">&gt; DONATE</a>
+          <a href="https://instagram.com/biopunklab" target="_blank" rel="noopener">&gt; INSTAGRAM</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          &copy; <span id="footer-year"></span> BIOPUNK. ALL RIGHTS RESERVED.
+        </div>
+        <div class="footer-sys">
+          SYS: ONLINE &nbsp;|&nbsp; NODE: SF-01 &nbsp;|&nbsp; STATUS: NOMINAL
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ── Minimal JS ── -->
+  <script>
+    // Footer year
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+    // Mobile nav toggle
+    const toggle = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+    if (toggle && navLinks) {
+      toggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      // Close nav on link click (mobile)
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+  </script>
+
+</body>
+</html>

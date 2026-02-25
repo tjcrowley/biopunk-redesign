@@ -1,0 +1,695 @@
+/* =============================================
+   BIOPUNK LAB — DESIGN V3
+   Art Punk / Brutalist Poster
+   Inspired by Fugazi, Sonic Youth, Frank Kozik
+   ============================================= */
+
+/* ---------- Reset & Base ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #000000;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 400;
+  line-height: 1.4;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.2);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ---------- Typography ---------- */
+.anton {
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+
+.barlow {
+  font-family: 'Barlow Condensed', sans-serif;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.85em 2em;
+  border: 3px solid #000000;
+  cursor: pointer;
+  transition: background-color 0.1s, color 0.1s;
+  line-height: 1;
+}
+
+.btn-red {
+  background-color: #FF0000;
+  color: #FFFFFF;
+  border-color: #FF0000;
+}
+
+.btn-red:hover {
+  background-color: #000000;
+  border-color: #000000;
+  color: #FFFFFF;
+}
+
+.btn-black {
+  background-color: #000000;
+  color: #FFFFFF;
+  border-color: #000000;
+}
+
+.btn-black:hover {
+  background-color: #FF0000;
+  border-color: #FF0000;
+  color: #FFFFFF;
+}
+
+.btn-white {
+  background-color: #FFFFFF;
+  color: #000000;
+  border-color: #FFFFFF;
+}
+
+.btn-white:hover {
+  background-color: #FF0000;
+  border-color: #FF0000;
+  color: #FFFFFF;
+}
+
+.btn-white-outline {
+  background-color: transparent;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+.btn-white-outline:hover {
+  background-color: #FFFFFF;
+  color: #000000;
+}
+
+/* ============================================
+   NAV
+   ============================================ */
+#nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #FFFFFF;
+  border-bottom: 3px solid #FF0000;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  height: 56px;
+}
+
+.nav-logo {
+  font-family: 'Anton', sans-serif;
+  font-size: 1.75rem;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-links a {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #000000;
+  transition: color 0.1s;
+}
+
+.nav-links a:hover {
+  color: #FF0000;
+}
+
+/* Mobile hamburger */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+  background: none;
+  border: none;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  background-color: #000000;
+}
+
+/* ============================================
+   HERO
+   ============================================ */
+#hero {
+  min-height: 100vh;
+  background-color: #FFFFFF;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  padding: 6vw 5vw 6vw 5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: clamp(5rem, 20vw, 22vw);
+  color: #000000;
+  line-height: 0.85;
+  margin-bottom: 0.08em;
+}
+
+.hero-subtitle {
+  font-size: clamp(2rem, 7vw, 8vw);
+  color: #FF0000;
+  line-height: 0.9;
+  margin-bottom: 0.15em;
+}
+
+.hero-location {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #000000;
+  margin-bottom: 2rem;
+}
+
+/* Red stripe across hero */
+.hero-stripe {
+  width: calc(100% + 4rem);
+  margin-left: -2rem;
+  height: 14px;
+  background-color: #FF0000;
+  margin-bottom: 2.5rem;
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.25);
+}
+
+/* Diagonal slash overlay on hero image */
+.hero-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 60px;
+  height: 100%;
+  background-color: #FFFFFF;
+  clip-path: polygon(0 0, 40px 0, 0 100%);
+  z-index: 1;
+}
+
+/* ============================================
+   BOLD STATEMENT
+   ============================================ */
+#statement {
+  background-color: #FF0000;
+  padding: 6vw 5vw;
+  border-top: 4px solid #000000;
+  border-bottom: 4px solid #000000;
+}
+
+.statement-inner {
+  display: flex;
+  flex-direction: column;
+}
+
+.statement-line {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(3.5rem, 11vw, 14vw);
+  color: #FFFFFF;
+  text-transform: uppercase;
+  line-height: 0.88;
+  letter-spacing: -0.01em;
+}
+
+.statement-line:not(:last-child) {
+  border-bottom: 3px solid rgba(255,255,255,0.25);
+  padding-bottom: 0.05em;
+  margin-bottom: 0.05em;
+}
+
+/* ============================================
+   TAKE A CLASS
+   ============================================ */
+#classes {
+  background-color: #FFFFFF;
+  border-bottom: 4px solid #000000;
+}
+
+.split-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 70vh;
+}
+
+.split-image {
+  overflow: hidden;
+  position: relative;
+}
+
+.split-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(1) contrast(1.2);
+}
+
+.split-content {
+  padding: 5vw 5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.split-content-inner {
+  max-width: 540px;
+}
+
+.section-heading {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 7.5vw);
+  line-height: 0.88;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.section-heading.black { color: #000000; }
+.section-heading.white { color: #FFFFFF; }
+.section-heading.red   { color: #FF0000; }
+
+.section-body {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 400;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 420px;
+}
+
+.section-body.white { color: #FFFFFF; }
+.section-body.black { color: #000000; }
+
+/* Red separator bar within sections */
+.section-bar {
+  width: 60px;
+  height: 6px;
+  background-color: #FF0000;
+  margin-bottom: 1.5rem;
+}
+
+.section-bar.white { background-color: #FFFFFF; }
+.section-bar.black { background-color: #000000; }
+
+/* ============================================
+   BECOME A MEMBER
+   ============================================ */
+#membership {
+  background-color: #FF0000;
+  border-bottom: 4px solid #000000;
+}
+
+#membership .split-section {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Image on right — content left */
+#membership .split-image {
+  order: 2;
+}
+#membership .split-content {
+  order: 1;
+}
+
+/* ============================================
+   JOIN US
+   ============================================ */
+#join {
+  background-color: #000000;
+  border-bottom: 4px solid #FF0000;
+  position: relative;
+  overflow: hidden;
+}
+
+.join-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 70vh;
+}
+
+.join-image {
+  overflow: hidden;
+  position: relative;
+}
+
+.join-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(1) contrast(1.2);
+  /* Darken image for black bg section */
+  mix-blend-mode: luminosity;
+  opacity: 0.75;
+}
+
+.join-content {
+  padding: 5vw 5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.join-content-inner {
+  max-width: 540px;
+}
+
+/* Large decorative text behind JOIN US */
+.join-bg-text {
+  font-family: 'Anton', sans-serif;
+  font-size: 22vw;
+  color: #FF0000;
+  opacity: 0.08;
+  position: absolute;
+  bottom: -0.2em;
+  right: -0.05em;
+  line-height: 1;
+  text-transform: uppercase;
+  pointer-events: none;
+  z-index: 0;
+  white-space: nowrap;
+}
+
+.join-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+#footer {
+  background-color: #000000;
+  border-top: 4px solid #FF0000;
+  padding: 4rem 5vw 2.5rem;
+}
+
+.footer-logo {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(3rem, 8vw, 6rem);
+  color: #FFFFFF;
+  text-transform: uppercase;
+  line-height: 0.9;
+  margin-bottom: 2rem;
+  letter-spacing: -0.01em;
+}
+
+.footer-divider {
+  width: 100%;
+  height: 2px;
+  background-color: #FF0000;
+  margin-bottom: 2rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.footer-links a {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #FFFFFF;
+  transition: color 0.1s;
+}
+
+.footer-links a:hover {
+  color: #FF0000;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-copyright {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: #FFFFFF;
+  opacity: 0.55;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.footer-tagline {
+  font-family: 'Anton', sans-serif;
+  font-size: 1rem;
+  color: #FF0000;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ============================================
+   RESPONSIVE — MOBILE FIRST
+   ============================================ */
+@media (max-width: 768px) {
+
+  /* NAV */
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 56px;
+    left: 0;
+    right: 0;
+    background-color: #FFFFFF;
+    flex-direction: column;
+    gap: 0;
+    border-bottom: 3px solid #FF0000;
+    z-index: 99;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+    border-top: 1px solid #000000;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 0.9rem 2rem;
+    font-size: 1rem;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  /* HERO */
+  #hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding-bottom: 0;
+  }
+
+  .hero-content {
+    padding: 3rem 1.5rem 2.5rem;
+    order: 2;
+  }
+
+  .hero-title {
+    font-size: clamp(4rem, 28vw, 8rem);
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1.8rem, 12vw, 3.5rem);
+  }
+
+  .hero-location {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-stripe {
+    height: 10px;
+    margin-bottom: 2rem;
+  }
+
+  .hero-image {
+    order: 1;
+    height: 55vw;
+    min-height: 260px;
+    position: relative;
+  }
+
+  .hero-image::after {
+    display: none;
+  }
+
+  /* STATEMENT */
+  #statement {
+    padding: 3rem 1.5rem;
+  }
+
+  .statement-line {
+    font-size: clamp(2.8rem, 16vw, 6rem);
+  }
+
+  /* SPLITS */
+  .split-section {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .split-image {
+    height: 60vw;
+    min-height: 240px;
+  }
+
+  .split-content {
+    padding: 2.5rem 1.5rem;
+  }
+
+  /* MEMBER — reset order on mobile */
+  #membership .split-image { order: 1; }
+  #membership .split-content { order: 2; }
+
+  /* JOIN */
+  .join-inner {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .join-image {
+    height: 60vw;
+    min-height: 240px;
+  }
+
+  .join-content {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .join-bg-text {
+    font-size: 40vw;
+    opacity: 0.06;
+  }
+
+  /* FOOTER */
+  #footer {
+    padding: 3rem 1.5rem 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-ctas {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .section-heading {
+    font-size: clamp(2.2rem, 12vw, 4rem);
+  }
+}
+
+/* ============================================
+   UTILITY
+   ============================================ */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}

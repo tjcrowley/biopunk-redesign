@@ -1,0 +1,13 @@
+name: biopunk-redesign
+static_sites:
+- name: biopunk-redesign
+  github:
+    repo: tjcrowley/biopunk-redesign
+    branch: main
+    deploy_on_push: true
+  build_command: ""
+  output_dir: /
+  index_document: index.html
+  error_document: index.html
+  envs: []
+region: sfo
